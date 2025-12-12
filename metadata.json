@@ -1,0 +1,5 @@
+{
+  "name": "NeoAcquire",
+  "description": "A modernized, mobile-friendly web version of the classic board game Acquire. Features AI opponents and a Gemini-powered strategic advisor.",
+  "requestFramePermissions": []
+}

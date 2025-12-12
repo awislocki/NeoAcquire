@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acquire Retro</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&amp;family=Work+Sans:wght@300;400;500;600;700&amp;family=Chivo+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "retro-bg": "#dfd7c5",
+                        "retro-panel": "#2c3e50",
+                        "retro-text": "#1a1a1a",
+                        "primary": "#008b8b",
+                        "background-light": "#e8e1d5",
+                        "background-dark": "#101622",
+                        "corp-luxor": "#d94c4c", 
+                        "corp-tower": "#e6b800", 
+                        "corp-american": "#2c6ca8", 
+                        "corp-festival": "#4a9c4a", 
+                        "corp-worldwide": "#d97b2b", 
+                        "corp-imperial": "#c25e8a", 
+                        "corp-continental": "#1ca1c1",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "sans-serif"],
+                        "retro": ["Righteous", "display"],
+                        "mono": ["Chivo Mono", "monospace"]
+                    },
+                    boxShadow: {
+                        'retro-card': '2px 2px 0px 0px rgba(0,0,0,0.15)',
+                        'retro-button': '3px 3px 0px 0px rgba(0,0,0,0.25)',
+                        'retro-button-active': '1px 1px 0px 0px rgba(0,0,0,0.25)',
+                        'tile-3d': 'inset 0 0 0 1px rgba(255,255,255,0.2), 0 2px 0 #1a202c, 0 3px 3px rgba(0,0,0,0.3)',
+                        'tile-3d-active': 'inset 0 0 0 1px rgba(255,255,255,0.2), 0 4px 0 #0f172a, 0 5px 5px rgba(0,0,0,0.3)',
+                        'board-inset': 'inset 2px 2px 8px rgba(0,0,0,0.2)',
+                    },
+                    backgroundImage: {
+                        'paper-texture': "url('https://www.transparenttextures.com/patterns/cardboard.png')",
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+      .no-scrollbar::-webkit-scrollbar {
+          display: none;
+      }
+      .no-scrollbar {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+      }
+      .plastic-shine {
+          position: relative;
+          overflow: hidden;
+      }
+      .plastic-shine::after {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          height: 40%;
+          background: linear-gradient(to bottom, rgba(255,255,255,0.15) 0%, rgba(255,255,255,0.05) 50%, rgba(255,255,255,0) 100%);
+          pointer-events: none;
+          border-radius: inherit;
+      }
+      body {
+        min-height: 100dvh;
+        overscroll-behavior: none;
+      }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.294.0?external=react",
+    "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
+    "@google/genai": "https://esm.sh/@google/genai@^1.33.0",
+    "react": "https://esm.sh/react@18.2.0",
+    "react/jsx-runtime": "https://esm.sh/react@18.2.0/jsx-runtime",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+  </head>
+  <body class="bg-background-light text-retro-text overflow-hidden h-screen flex flex-col font-display selection:bg-primary selection:text-white" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAVMjaC9Tkb2luoZdkKcYtwhqyVjkQSZXQQg9jN3ZbcRup8ZdcMeT7O52P7uGzdOIX22S6PuL1FFDiLRsdl-rydqaiLVtlMXNFAna5EB_QDN__oVibJBOPNdPgwunJrpAC48ECksxviuIsIS-CSJ7JT9zDsPi0dIYNb7hC2BgJ_A1rHH6Ixh-tlywTqsXD-H3PXq85XjUTDGn3wMiSH28TakHA1FGpJKMLqkZByrSv2Vi5Nbx65m9za7bNoY-xXrnaZcKjKBHge8LU');">
+    <div id="root" class="h-full flex flex-col"></div>
+  </body>
+</html>
